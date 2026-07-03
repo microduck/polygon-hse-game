@@ -1,0 +1,135 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<problem revision="13" short-name="hse-finals-sum-it-up" url="https://polygon.codeforces.com/p85bO0l/pakhomovee/hse-finals-sum-it-up">
+    <names>
+        <name language="russian" value="Игра с шариками"/>
+    </names>
+    <statements>
+        <statement charset="UTF-8" language="russian" mathjax="true" path="statements/russian/problem.tex" type="application/x-tex"/>
+        <statement charset="UTF-8" language="russian" mathjax="true" path="statements/.html/russian/problem.html" type="text/html"/>
+        <statement language="russian" path="statements/.pdf/russian/problem.pdf" type="application/pdf"/>
+    </statements>
+    <judging cpu-name="Intel(R) Core(TM) i3-8100 CPU @ 3.60GHz" cpu-speed="3600" input-file="" output-file="" run-count="1">
+        <testset name="tests">
+            <time-limit>1000</time-limit>
+            <memory-limit>268435456</memory-limit>
+            <test-count>21</test-count>
+            <input-path-pattern>tests/%02d</input-path-pattern>
+            <answer-path-pattern>tests/%02d.a</answer-path-pattern>
+            <tests>
+                <test group="0" method="manual" points="0.0" sample="true"/>
+                <test cmd="gen -n=100 -c=99" group="1" method="generated" points="5.0"/>
+                <test cmd="gen -n=100 -c=98" group="1" method="generated" points="5.0"/>
+                <test cmd="gen -n=100 -c=97" group="1" method="generated" points="5.0"/>
+                <test cmd="gen -n=100 -c=96" group="1" method="generated" points="5.0"/>
+                <test cmd="gen -n=100 -c=95" group="1" method="generated" points="5.0"/>
+                <test cmd="gen -n=100000 -c=99" group="2" method="generated" points="5.0"/>
+                <test cmd="gen -n=100000 -c=98" group="2" method="generated" points="5.0"/>
+                <test cmd="gen -n=100000 -c=97" group="2" method="generated" points="5.0"/>
+                <test cmd="gen -n=100000 -c=96" group="2" method="generated" points="5.0"/>
+                <test cmd="gen -n=100000 -c=95" group="2" method="generated" points="5.0"/>
+                <test cmd="gen -n=100000 -c=999999999" group="3" method="generated" points="5.0"/>
+                <test cmd="gen -n=100000 -c=999999998" group="3" method="generated" points="5.0"/>
+                <test cmd="gen -n=100000 -c=999999997" group="3" method="generated" points="5.0"/>
+                <test cmd="gen -n=100000 -c=999999996" group="3" method="generated" points="5.0"/>
+                <test cmd="gen -n=100000 -c=999999995" group="3" method="generated" points="5.0"/>
+                <test cmd="gen -n=100000 -c=999999994" group="3" method="generated" points="5.0"/>
+                <test cmd="gen -n=100000 -c=999999993" group="3" method="generated" points="5.0"/>
+                <test cmd="gen -n=100000 -c=999999992" group="3" method="generated" points="5.0"/>
+                <test cmd="gen -n=100000 -c=999999991" group="3" method="generated" points="5.0"/>
+                <test cmd="gen -n=100000 -c=999999990" group="3" method="generated" points="5.0"/>
+            </tests>
+            <groups>
+                <group feedback-policy="complete" name="0" points-policy="each-test"/>
+                <group feedback-policy="icpc" name="1" points-policy="each-test"/>
+                <group feedback-policy="icpc" name="2" points-policy="each-test"/>
+                <group feedback-policy="icpc" name="3" points-policy="each-test"/>
+            </groups>
+        </testset>
+    </judging>
+    <files>
+        <resources>
+            <file path="files/olymp.sty"/>
+            <file path="files/problem.tex"/>
+            <file path="files/statements.ftl"/>
+            <file path="files/testlib.h" type="h.g++"/>
+        </resources>
+        <executables>
+            <executable>
+                <source path="files/gen.cpp" type="cpp.gcc14-64-msys2-g++23"/>
+            </executable>
+            <executable>
+                <source path="files/validate.cpp" type="cpp.gcc14-64-msys2-g++23"/>
+            </executable>
+        </executables>
+    </files>
+    <assets>
+        <checker name="std::ncmp.cpp" type="testlib">
+            <source path="files/check.cpp" type="cpp.g++17"/>
+            <copy path="check.cpp"/>
+            <testset>
+                <test-count>0</test-count>
+                <input-path-pattern>files/tests/checker-tests/%02d</input-path-pattern>
+                <output-path-pattern>files/tests/checker-tests/%02d.o</output-path-pattern>
+                <answer-path-pattern>files/tests/checker-tests/%02d.a</answer-path-pattern>
+                <tests/>
+            </testset>
+        </checker>
+        <validators>
+            <validator>
+                <source path="files/validate.cpp" type="cpp.gcc14-64-msys2-g++23"/>
+                <testset>
+                    <test-count>15</test-count>
+                    <input-path-pattern>files/tests/validator-tests/%02d</input-path-pattern>
+                    <tests>
+                        <test verdict="valid"/>
+                        <test verdict="valid"/>
+                        <test verdict="valid"/>
+                        <test verdict="valid"/>
+                        <test verdict="valid"/>
+                        <test verdict="invalid"/>
+                        <test verdict="invalid"/>
+                        <test verdict="invalid"/>
+                        <test verdict="invalid"/>
+                        <test verdict="invalid"/>
+                        <test verdict="invalid"/>
+                        <test verdict="valid"/>
+                        <test verdict="invalid"/>
+                        <test verdict="invalid"/>
+                        <test verdict="valid"/>
+                    </tests>
+                </testset>
+            </validator>
+        </validators>
+        <solutions>
+            <solution tag="rejected">
+                <source path="solutions/positive.py" type="python.3"/>
+            </solution>
+            <solution tag="rejected">
+                <source path="solutions/slv.cpp" type="cpp.gcc14-64-msys2-g++23"/>
+            </solution>
+            <solution tag="accepted">
+                <source path="solutions/slv_ok.cpp" type="cpp.gcc14-64-msys2-g++23"/>
+            </solution>
+            <solution tag="main">
+                <source path="solutions/solve.py" type="python.3"/>
+            </solution>
+            <solution tag="accepted">
+                <source path="solutions/sweezyk_ok.cpp" type="cpp.gcc14-64-msys2-g++23"/>
+            </solution>
+            <solution tag="time-limit-exceeded">
+                <source path="solutions/sweezyk_slow.cpp" type="cpp.gcc14-64-msys2-g++23"/>
+            </solution>
+        </solutions>
+    </assets>
+    <properties>
+        <property name="tests-wellformed" value="true"/>
+    </properties>
+    <stresses>
+        <stress-count>0</stress-count>
+        <stress-path-pattern>stresses/%03d</stress-path-pattern>
+        <list/>
+    </stresses>
+    <tags>
+        <tag value="math"/>
+    </tags>
+</problem>
